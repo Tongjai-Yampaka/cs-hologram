@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>CS Future Heroes — ดูตัวละครโดยไม่ใช้กล้อง</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+
+<body class="preview">
+    <header class="hud">
+        <div class="eyebrow">RMUTTO · CS INNOVATION PLAYGROUND</div>
+        <h1>CS FUTURE HEROES</h1>
+        <div class="tagline">Game-Style Hologram AR · ดูตัวละครโดยไม่ใช้กล้อง</div>
+        <div class="sequence-indicator" aria-label="ลำดับตัวละคร"></div>
+        <nav class="controls"><button id="toggle-auto">⏸ หยุดชั่วคราว</button><button id="wave">✦
+                เคลื่อนไหว</button><button id="speak">🔊 ฟังคำแนะนำ</button><a href="index.html">เปิดกล้อง AR</a><a
+                href="marker.html">มาร์กเกอร์ HIRO</a></nav>
+        <div class="details" aria-live="polite"></div>
+        <div class="auto-caption">แสดงวนอัตโนมัติทุก 7 วินาที · MEENA → BM → ALISS → WIN</div>
+    </header>
+    <div class="view"><a-scene embedded vr-mode-ui="enabled:false" renderer="antialias:true;colorManagement:true"
+            loading-screen="enabled:false"><a-assets><img id="asset0" src="meena.png" crossorigin="anonymous"><img
+                    id="asset1" src="bm.png" crossorigin="anonymous"><img id="asset2" src="aliss.png"
+                    crossorigin="anonymous"><img id="asset3" src="win.png" crossorigin="anonymous"></a-assets><a-entity
+                class="stage" position="0 -0.90 -3.0"></a-entity><a-entity camera position="0 0 0"
+                look-controls="enabled:false" wasd-controls="enabled:false"></a-entity></a-scene></div>
+    <footer class="foot"><span id="status">Preview ใช้งานได้บน localhost โดยไม่ต้องเปิดกล้อง</span> · 2.5D AR
+        จากภาพต้นฉบับล่าสุด ไม่ใช่โมเดล 3D ที่หมุนดูรอบด้านได้</footer>
+    <script src="heroes.js"></script>
+</body>
+
+</html>

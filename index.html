@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>CS Future Heroes — เปิดกล้อง AR</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+    <script src="https://raw.githack.com/AR-js-org/AR.js/3.4.7/aframe/build/aframe-ar.js"></script>
+</head>
+
+<body class="ar">
+    <header class="hud">
+        <div class="eyebrow">RMUTTO · CS INNOVATION PLAYGROUND</div>
+        <h1>CS FUTURE HEROES</h1>
+        <div class="tagline">Game-Style Hologram AR · เปิดกล้อง AR</div>
+        <div class="sequence-indicator" aria-label="ลำดับตัวละคร"></div>
+        <nav class="controls"><button id="toggle-auto">⏸ หยุดชั่วคราว</button><button id="wave">✦
+                เคลื่อนไหว</button><button id="speak">🔊 ฟังคำแนะนำ</button><a href="preview.html">ดู Preview</a><a
+                href="marker.html">มาร์กเกอร์ HIRO</a></nav>
+        <div class="details" aria-live="polite"></div>
+        <div class="auto-caption">แสดงวนอัตโนมัติทุก 7 วินาที · MEENA → BM → ALISS → WIN</div>
+    </header><a-scene embedded vr-mode-ui="enabled:false" renderer="alpha:true;antialias:true;colorManagement:true"
+        arjs="sourceType:webcam;debugUIEnabled:false;trackingMethod:best" loading-screen="enabled:false"><a-assets><img
+                id="asset0" src="meena.png" crossorigin="anonymous"><img id="asset1" src="bm.png"
+                crossorigin="anonymous"><img id="asset2" src="aliss.png" crossorigin="anonymous"><img id="asset3"
+                src="win.png" crossorigin="anonymous"></a-assets><a-marker id="marker" preset="hiro" smooth="true"
+            smoothCount="6" smoothTolerance=".01" smoothThreshold="4"><a-entity scale=".92 .92 .92"><a-entity
+                    class="stage"></a-entity></a-entity></a-marker><a-entity camera></a-entity></a-scene>
+    <footer class="foot"><span id="status">อนุญาตกล้อง แล้วส่องมาร์กเกอร์ HIRO</span> · 2.5D AR จากภาพต้นฉบับล่าสุด
+        ไม่ใช่โมเดล 3D ที่หมุนดูรอบด้านได้</footer>
+    <script src="heroes.js"></script>
+</body>
+
+</html>
